@@ -1,741 +1,426 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/images/logo.png"
+    <title>Mehdi Hilm · Gaming Creator</title>
+    <meta
+      name="description"
+      content="Mehdi Hilm — Moroccan gaming creator. FUT drafts, career modes, eFootball pack openings and GTA RP chaos for 530K+ subscribers."
     />
+    <meta property="og:title" content="Mehdi Hilm · Gaming Creator 🇲🇦" />
+    <meta
+      property="og:description"
+      content="530K on YouTube. 60M+ views. Zero chill. Let's make something fun."
+    />
+    <meta property="og:image" content="assets/images/image-profile-desktop.webp" />
+    <meta name="theme-color" content="#0c0a18" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logo.png" />
 
-    <title>Mehdi Hilm</title>
-    <!-- StyleSheets -->
-    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-
-    <!-- Scripts -->
     <script src="main.js" defer></script>
   </head>
   <body>
-    <div id="viewport">
-      <div class="container">
-        <header>
-          <nav class="nav-primary">
-            <div class="logo"><p>Mehdi Hilm</p></div>
-            <ul class="socials hide-cursor">
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://github.com/MehdiHilm"
-                  title="Github"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <path
-                      fill="#FFF"
-                      fill-rule="evenodd"
-                      d="M12.304 0C5.506 0 0 5.506 0 12.304c0 5.444 3.522 10.042 8.413 11.672.615.108.845-.261.845-.584 0-.292-.015-1.261-.015-2.291-3.091.569-3.891-.754-4.137-1.446-.138-.354-.738-1.446-1.261-1.738-.43-.23-1.046-.8-.016-.815.97-.015 1.661.892 1.892 1.261 1.107 1.86 2.876 1.338 3.584 1.015.107-.8.43-1.338.784-1.646-2.738-.307-5.598-1.368-5.598-6.074 0-1.338.477-2.446 1.26-3.307-.122-.308-.553-1.569.124-3.26 0 0 1.03-.323 3.383 1.26.985-.276 2.03-.415 3.076-.415 1.046 0 2.092.139 3.076.416 2.353-1.6 3.384-1.261 3.384-1.261.676 1.691.246 2.952.123 3.26.784.861 1.26 1.953 1.26 3.307 0 4.721-2.875 5.767-5.613 6.074.446.385.83 1.123.83 2.277 0 1.645-.015 2.968-.015 3.383 0 .323.231.708.846.584a12.324 12.324 0 0 0 8.382-11.672C24.607 5.506 19.101 0 12.304 0Z"
-                    />
-                  </svg>
-                </a>
-              </li>
+    <canvas id="confetti" aria-hidden="true"></canvas>
 
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://www.youtube.com/@MehdiHilm"
-                  title="YouTube"
-                >
-                  <svg
-                    fill="#ffff"
-                    height="24px"
-                    width="25px"
-                    version="1.1"
-                    id="Layer_1"
-                    xmlns="http://www.w3.org/2000/svg"
-                    xmlns:xlink="http://www.w3.org/1999/xlink"
-                    viewBox="0 0 310 310"
-                    xml:space="preserve"
-                  >
-                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                    <g
-                      id="SVGRepo_tracerCarrier"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    ></g>
-                    <g id="SVGRepo_iconCarrier">
-                      <g id="XMLID_822_">
-                        <path
-                          id="XMLID_823_"
-                          d="M297.917,64.645c-11.19-13.302-31.85-18.728-71.306-18.728H83.386c-40.359,0-61.369,5.776-72.517,19.938 C0,79.663,0,100.008,0,128.166v53.669c0,54.551,12.896,82.248,83.386,82.248h143.226c34.216,0,53.176-4.788,65.442-16.527 C304.633,235.518,310,215.863,310,181.835v-53.669C310,98.471,309.159,78.006,297.917,64.645z M199.021,162.41l-65.038,33.991 c-1.454,0.76-3.044,1.137-4.632,1.137c-1.798,0-3.592-0.484-5.181-1.446c-2.992-1.813-4.819-5.056-4.819-8.554v-67.764 c0-3.492,1.822-6.732,4.808-8.546c2.987-1.814,6.702-1.938,9.801-0.328l65.038,33.772c3.309,1.718,5.387,5.134,5.392,8.861 C204.394,157.263,202.325,160.684,199.021,162.41z"
-                        ></path>
-                      </g>
-                    </g>
-                  </svg>
-                </a>
-              </li>
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="top">
+      <a href="#top" class="nav__logo" aria-label="Mehdi Hilm, back to top">
+        <img src="assets/images/logo.png" alt="" width="28" height="28" />
+        <span>MEHDI HILM</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#squad">Squad</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a
+        class="btn btn--sub"
+        href="https://www.youtube.com/@MehdiHilm?sub_confirmation=1"
+        target="_blank"
+        rel="noopener"
+        >Subscribe</a
+      >
+    </header>
 
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://ma.linkedin.com/in/mehdi-hilm-1676b9297"
-                  title="LinkedIn"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <path
-                      fill="#FFF"
-                      fill-rule="evenodd"
-                      d="M5.551 3.304c-1.14 0-2.067.926-2.067 2.064 0 1.14.928 2.066 2.067 2.066a2.066 2.066 0 0 0 0-4.13ZM3.767 8.998v11.453h3.562L7.33 8.998H3.767Zm5.798 0V20.45l3.554.002.002-5.668c0-1.454.253-2.941 2.132-2.941 1.851 0 1.851 1.755 1.851 3.036v5.571l3.559-.001v-6.28c0-2.834-.517-5.457-4.27-5.457-1.763 0-2.916.997-3.368 1.85h-.05V8.997h-3.41ZM22.435 24H1.982c-.976 0-1.77-.777-1.77-1.732V1.731C.212.776 1.006 0 1.982 0h20.453c.98 0 1.777.776 1.777 1.73v20.538c0 .955-.797 1.732-1.777 1.732Z"
-                    />
-                  </svg>
-                </a>
-              </li>
-
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://www.instagram.com/mehdihil/"
-                  title="Instagram"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                    <g
-                      id="SVGRepo_tracerCarrier"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    ></g>
-                    <g id="SVGRepo_iconCarrier">
-                      <path
-                        fill-rule="evenodd"
-                        clip-rule="evenodd"
-                        d="M2 6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V18C22 20.2091 20.2091 22 18 22H6C3.79086 22 2 20.2091 2 18V6ZM6 4C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6ZM12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9ZM7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12ZM17.5 8C18.3284 8 19 7.32843 19 6.5C19 5.67157 18.3284 5 17.5 5C16.6716 5 16 5.67157 16 6.5C16 7.32843 16.6716 8 17.5 8Z"
-                        fill="#ffffff"
-                      ></path>
-                    </g>
-                  </svg>
-                </a>
-              </li>
-            </ul>
-          </nav>
-
-          <div class="header__img">
-            <picture>
-              <source
-                media="(max-width: 714px)"
-                srcset="assets/images/image-profile-mobile.webp"
-              />
-              <source
-                media="(min-width: 715px) and (max-width: 999px)"
-                srcset="assets/images/image-profile-tablet.webp"
-              />
-              <source
-                media="(min-width: 1000px)"
-                srcset="assets/images/image-profile-desktop.webp"
-              />
-              <img
-                src="assets/images/image-profile-mobile.webp"
-                alt="Mehdi Hilm front-end developer"
-              />
-            </picture>
-          </div>
-
-          <svg
-            class="circle"
-            xmlns="http://www.w3.org/2000/svg"
-            width="129"
-            height="129"
-          >
-            <circle
-              cx="830.5"
-              cy="585.5"
-              r="64"
-              fill="none"
-              stroke="#FFF"
-              transform="translate(-766 -521)"
-            />
-          </svg>
-
-          <svg
-            class="circles"
-            xmlns="http://www.w3.org/2000/svg"
-            width="530"
-            height="129"
-          >
-            <g fill="none" fill-rule="evenodd" stroke="#FFF" opacity=".25">
-              <ellipse cx="265" cy="40" rx="264.5" ry="39.5" />
-              <ellipse cx="265" cy="52" rx="264.5" ry="39.5" />
-              <ellipse cx="265" cy="65" rx="264.5" ry="39.5" />
-              <ellipse cx="265" cy="77" rx="264.5" ry="39.5" />
-              <ellipse cx="265" cy="89" rx="264.5" ry="39.5" />
-            </g>
-          </svg>
-
-          <div class="header__content">
-            <h1 class="header__content--title">
-              Hello! I'm
-              <div class="underlined">
-                "Mehdi"<span class="line"></span> Hilm.<span
-                  class="line"
-                ></span>
-              </div>
-            </h1>
-            <p class="header__content--para">
-              Based in Morocco, I'm a Content Creator and Full-Stack Student
-              passionate about Gaming and creating good content and websites.
-            </p>
-
-            <a class="btn-primary" href="#contact"> Contact me </a>
-          </div>
-        </header>
-        <main>
-          <hr />
-          <section class="skills">
-            <div class="skills__card">
-              <h2 class="skills__card--title">HTML</h2>
-              <p class="skills__card--para">6 Months Experience</p>
-            </div>
-            <div class="skills__card">
-              <h2 class="skills__card--title">CSS</h2>
-              <p class="skills__card--para">6 Months Experience</p>
-            </div>
-            <div class="skills__card">
-              <h2 class="skills__card--title">Javascript</h2>
-              <p class="skills__card--para">1 Months Experience</p>
-            </div>
-            <div class="skills__card">
-              <h2 class="skills__card--title">Java</h2>
-              <p class="skills__card--para">6 Months Experience</p>
-            </div>
-            <div class="skills__card">
-              <h2 class="skills__card--title">Photoshop</h2>
-              <p class="skills__card--para">6 Years Experience</p>
-            </div>
-            <div class="skills__card">
-              <h2 class="skills__card--title">Premier Pro</h2>
-              <p class="skills__card--para">4 Years Experience</p>
-            </div>
-
-            <svg
-              class="circles-skills"
-              xmlns="http://www.w3.org/2000/svg"
-              width="530"
-              height="129"
-            >
-              <g fill="none" fill-rule="evenodd" stroke="#FFF" opacity=".25">
-                <ellipse cx="265" cy="40" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="52" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="65" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="77" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="89" rx="264.5" ry="39.5" />
-              </g>
-            </svg>
-          </section>
-
-          <hr />
-          <hr style="opacity: 1; visibility: inherit" />
-
-          <section class="projects">
-            <div class="projects__header">
-              <h3 class="section__title slide-in-left">About Me</h3>
-              <a href="#contact" class="btn-primary slide-in-right"
-                >Contact me
-              </a>
-            </div>
-            <div style="grid-column: span 2">
-              <p
-                class="header__content--para"
-                style="min-width: 100%; text-align: center; margin: 0"
-              >
-                Greetings! I'm Mehdi Hilm, a 21-year-old enthusiast from
-                Morocco. My journey is one of perpetual exploration and growth,
-                driven by an insatiable hunger for knowledge and experience.
-                Following my baccalauréat, I delved into economics at the
-                Faculty of Legal, Economic and Social Sciences. However, my
-                quest for versatility led me to shift gears towards construction
-                management, where I honed my skills as a site manager at OFPPT
-                Marrakech. Eager to embrace new challenges, I ventured to Turkey
-                to pursue computer engineering at Kütahya Dumlupınar University.
-                Though the path was fraught with obstacles, each hurdle served
-                as a catalyst for personal and professional development.
-                Returning to Morocco, I found my passion in full stack
-                development at Racine School, where I continue to refine my
-                craft and expand my horizons. My journey is a testament to
-                resilience, adaptability, and the relentless pursuit of
-                excellence. With every twist and turn, I emerge stronger and
-                more determined than before. In addition to my academic
-                pursuits, I've garnered a substantial following as a gaming
-                content creator, boasting over 300k subscribers. Recognized as
-                one of the best gaming content creators in Morocco, I leverage
-                my creativity and expertise to engage audiences worldwide. Join
-                me as we navigate the ever-changing landscape of technology and
-                innovation. Together, let's push boundaries, defy expectations,
-                and chart a course towards success. Let's embark on this
-                journey, together.
-              </p>
-            </div>
-            <div
-              class="logo-slider"
-              data-v-4ef8651c=""
-              style="grid-column: span 2"
-            >
-              <div class="logos-slide" data-v-4ef8651c="">
-                <img
-                  src="assets\images\logo-dark.png"
-                  data-v-4ef8651c=""
-                />
-                <img src="assets\images\OFPPT.png" data-v-4ef8651c="" />
-                <img
-                  src="assets\images\Kütahya_Dumlupınar_Üniversitesi_logo.png"
-                  data-v-4ef8651c=""
-                />
-                <img src="assets\images\377578507_652174243678712_329085391521829555_n.png" data-v-4ef8651c="" />
-              </div>
-            </div>
-          </section>
-          <hr style="opacity: 1; visibility: inherit" />
-
-          <section class="projects">
-            <div class="projects__header">
-              <h3 class="section__title slide-in-left">Collaborations</h3>
-              <a href="#contact" class="btn-primary slide-in-right"
-                >Contact me
-              </a>
-            </div>
-            <div class="projects__card slide-in-left">
-              <div class="projects__card--img">
-                <div class="overlay">
-                  <div class="projects__card--links touch">
-                    <a
-                      href="https://youtu.be/iGzdC1QiSJc?si=xdwehkZ856JnM-lf"
-                      class="btn-primary hide-cursor"
-                      >Watch Video</a
-                    ><a
-                      href="https://www.eligue1.com/"
-                      class="btn-primary hide-cursor"
-                      >Visit their Website</a
-                    >
-                  </div>
-                </div>
-                <picture>
-                  <source
-                    media="(max-width:714px)"
-                    srcset="./assets/images/thumbnail-project-1-small.webp"
-                  />
-                  <source
-                    media="(min-width:715px)"
-                    srcset="./assets/images/thumbnail-project-1-large.webp"
-                  />
-                  <img
-                    src="./assets/images/thumbnail-project-1-small.webp"
-                    alt="Design Portofolio"
-                  />
-                </picture>
-              </div>
-              <div class="projects__card--content">
-                <h4>Ligue 1 Uber Eats</h4>
-                <p>
-                  فوت درافت ولكن بتشكيلة الدوري الفرنسي فقط 🤩🔥 !! | EA FC 24
-                </p>
-              </div>
-              <div class="projects__card--links">
-                <a
-                  href="https://youtu.be/iGzdC1QiSJc?si=xdwehkZ856JnM-lf"
-                  class="btn-primary hide-cursor"
-                  >Watch Video</a
-                ><a
-                  href="https://www.eligue1.com/"
-                  class="btn-primary hide-cursor"
-                  >Visit their Website</a
-                >
-              </div>
-            </div>
-
-            <div class="projects__card slide-in-right">
-              <div class="projects__card--img">
-                <div class="overlay">
-                  <div class="projects__card--links touch">
-                    <a
-                      href="https://youtu.be/rM2BC5iUKQ8?si=g2Y2LBPH8Q0olOPf"
-                      class="btn-primary hide-cursor"
-                      >Watch Video</a
-                    ><a
-                      href="https://www.xbox.com/en-US/xbox-game-pass"
-                      class="btn-primary hide-cursor"
-                      >Visit their Website</a
-                    >
-                  </div>
-                </div>
-                <picture>
-                  <source
-                    media="(max-width:714px)"
-                    srcset="./assets/images/thumbnail-project-2-small.webp"
-                  />
-                  <source
-                    media="(min-width:715px)"
-                    srcset="./assets/images/thumbnail-project-2-large.webp"
-                  />
-                  <img
-                    src="./assets/images/thumbnail-project-2-small.webp"
-                    alt=" E-learning landing page"
-                  />
-                </picture>
-              </div>
-              <div class="projects__card--content">
-                <h4>Xbox Game Pass</h4>
-                <p>أخيرا ركبت سيارة أحلامي !! 🔥🚗 | FORZA MOTORSPORT</p>
-              </div>
-              <div class="projects__card--links">
-                <a
-                  href="https://youtu.be/rM2BC5iUKQ8?si=g2Y2LBPH8Q0olOPf"
-                  class="btn-primary hide-cursor"
-                  >Watch Video</a
-                ><a
-                  href="https://www.xbox.com/en-US/xbox-game-pass"
-                  class="btn-primary hide-cursor"
-                  >Visit their Website</a
-                >
-              </div>
-            </div>
-
-            <div class="projects__card slide-in-left">
-              <div class="projects__card--img">
-                <div class="overlay">
-                  <div class="projects__card--links touch">
-                    <a
-                      href="https://www.youtube.com/live/WhLP__coAeI?si=7SREEl4bvfvheZ9A"
-                      class="btn-primary hide-cursor"
-                      >Watch Video</a
-                    ><a
-                      href="https://www.pubgmobile.com/en-US/home.shtml"
-                      class="btn-primary hide-cursor"
-                      >Visit their Website</a
-                    >
-                  </div>
-                </div>
-                <picture>
-                  <source
-                    media="(max-width:714px)"
-                    srcset="./assets/images/thumbnail-project-3-small.webp"
-                  />
-                  <source
-                    media="(min-width:715px)"
-                    srcset="./assets/images/thumbnail-project-3-large.webp"
-                  />
-                  <img
-                    src="./assets/images/thumbnail-project-3-small.webp"
-                    alt=" E-learning landing page"
-                  />
-                </picture>
-              </div>
-              <div class="projects__card--content">
-                <h4>PUBG Mobile</h4>
-                <p>العرض الرئيسي لـ PUBGM Global Chicken Cup 🐔</p>
-              </div>
-              <div class="projects__card--links">
-                <a
-                  href="https://www.youtube.com/live/WhLP__coAeI?si=7SREEl4bvfvheZ9A"
-                  class="btn-primary hide-cursor"
-                  >Watch Video</a
-                ><a
-                  href="https://www.pubgmobile.com/en-US/home.shtml"
-                  class="btn-primary hide-cursor"
-                  >Visit their Website</a
-                >
-              </div>
-            </div>
-
-            <div class="projects__card slide-in-right">
-              <div class="projects__card--img">
-                <div class="overlay">
-                  <div class="projects__card--links touch">
-                    <a
-                      href="https://youtu.be/WYcj2Oifmao?si=o0GC1DtsNnS3-XEl"
-                      class="btn-primary hide-cursor"
-                      >Watch Video</a
-                    ><a
-                      href="https://connectgaming.ma/"
-                      class="btn-primary hide-cursor"
-                      >Visit their Website</a
-                    >
-                  </div>
-                </div>
-                <picture>
-                  <source
-                    media="(max-width:714px)"
-                    srcset="./assets/images/thumbnail-project-4-small.webp"
-                  />
-                  <source
-                    media="(min-width:715px)"
-                    srcset="./assets/images/thumbnail-project-4-large.webp"
-                  />
-                  <img
-                    src="./assets/images/thumbnail-project-4-small.webp"
-                    alt="Todo web app"
-                  />
-                </picture>
-              </div>
-              <div class="projects__card--content">
-                <h4>Connect Maroc</h4>
-                <p>تحدي الفوت درافت باللاعبين الأكثر شهرة 🤩🔥 !! | EA FC 24</p>
-              </div>
-              <div class="projects__card--links">
-                <a
-                  href="https://youtu.be/WYcj2Oifmao?si=o0GC1DtsNnS3-XEl"
-                  class="btn-primary hide-cursor"
-                  >Watch Video</a
-                ><a
-                  href="https://connectgaming.ma/"
-                  class="btn-primary hide-cursor"
-                  >Visit their Website</a
-                >
-              </div>
-            </div>
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="pill">🇲🇦 Gaming creator from Morocco</p>
+          <h1 class="hero__title">
+            <span class="hero__hey">Yo! I'm</span>
+            <span class="glitch" data-text="MEHDI">MEHDI</span>
+            <span class="glitch glitch--alt" data-text="HILM">HILM</span>
+          </h1>
+          <p class="hero__lede">
+            FUT drafts, career modes, eFootball pack openings and GTA&nbsp;RP
+            chaos, served with way too many 🔥 emojis since 2015.
+            <strong>530K subscribers. 60M+ views. Zero chill.</strong>
+          </p>
+          <div class="hero__cta">
             <a
+              class="btn btn--primary"
               href="https://www.youtube.com/@MehdiHilm"
-              class="btn-primary slide-in-right"
-              >+More</a
+              target="_blank"
+              rel="noopener"
+              >▶ Watch on YouTube</a
             >
-          </section>
-        </main>
+            <a class="btn btn--ghost" href="#contact">🤝 Work with me</a>
+          </div>
+        </div>
+
+        <div class="hero__card-wrap">
+          <button
+            class="card"
+            id="playerCard"
+            type="button"
+            aria-label="Mehdi Hilm player card. Click to open the pack."
+          >
+            <span class="card__shine" aria-hidden="true"></span>
+            <span class="card__top">
+              <span class="card__rating">99</span>
+              <span class="card__pos">CRT</span>
+              <span class="card__flag" aria-hidden="true"
+                ><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#c1272d" /><path d="M15 6.2l1.1 3.4h3.6l-2.9 2.1 1.1 3.4-2.9-2.1-2.9 2.1 1.1-3.4-2.9-2.1h3.6z" fill="none" stroke="#006233" stroke-width="0.9" /></svg
+              ></span>
+              <span class="card__club" aria-hidden="true">▶</span>
+            </span>
+            <img
+              class="card__photo"
+              src="assets/images/image-profile-desktop.webp"
+              alt="Mehdi Hilm"
+              width="890"
+              height="1440"
+            />
+            <span class="card__name">HILM</span>
+            <span class="card__stats">
+              <span><b>530K</b> SUB</span>
+              <span><b>365</b> VID</span>
+              <span><b>60M</b> VWS</span>
+              <span><b>158K</b> IG</span>
+              <span><b>11</b> YRS</span>
+              <span><b>99</b> HYPE</span>
+            </span>
+          </button>
+          <p class="hint" id="cardHint">↑ psst… open the pack</p>
+        </div>
+      </section>
+
+      <!-- ============ TICKER ============ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>EA FC</span><span>⚽</span><span>eFootball</span><span>🔥</span
+          ><span>FUT Draft</span><span>🎮</span><span>Career Mode</span
+          ><span>🏆</span><span>From Zero</span><span>🚗</span
+          ><span>GTA V RP</span><span>🐔</span><span>PUBG Mobile</span
+          ><span>🏎️</span><span>Forza</span><span>📦</span
+          ><span>Pack Openings</span><span>🇲🇦</span>
+          <span>EA FC</span><span>⚽</span><span>eFootball</span><span>🔥</span
+          ><span>FUT Draft</span><span>🎮</span><span>Career Mode</span
+          ><span>🏆</span><span>From Zero</span><span>🚗</span
+          ><span>GTA V RP</span><span>🐔</span><span>PUBG Mobile</span
+          ><span>🏎️</span><span>Forza</span><span>📦</span
+          ><span>Pack Openings</span><span>🇲🇦</span>
+        </div>
       </div>
 
-      <footer>
-        <section id="contact">
-          <div class="container">
-            <div class="header__contact slide-in-left">
-              <h3 class="section__title">Contact</h3>
-              <p class="header__contact--para">
-                I would love to hear about your project and how I could help.
-                Please fill in the form, and I’ll get back to you as soon as
-                possible.
-              </p>
-            </div>
-
-            <form action="GET" id="contact-form">
-              <div class="form-field hide-cursor">
-                <input
-                  type="text"
-                  name="name"
-                  id="name"
-                  placeholder="Name"
-                  required
-                />
-                <p class="error-message">Sorry, input cannot be empty</p>
-                <img
-                  class="error-sign"
-                  src="./assets/images/error.svg"
-                  alt="error sign"
-                />
-              </div>
-              <div class="form-field hide-cursor">
-                <input
-                  type="email"
-                  name="email"
-                  id="email"
-                  placeholder="Email"
-                  required
-                />
-                <p class="error-message">Sorry, invalid format here</p>
-                <img
-                  class="error-sign"
-                  src="./assets/images/error.svg"
-                  alt="error sign"
-                />
-              </div>
-              <div class="form-field hide-cursor">
-                <textarea
-                  name="message"
-                  id="message"
-                  cols="30"
-                  rows="5"
-                  placeholder="Message"
-                  required
-                ></textarea>
-                <p class="error-message">Sorry, text is too short</p>
-                <img
-                  class="error-sign"
-                  src="./assets/images/error.svg"
-                  alt="error sign"
-                />
-              </div>
-              <button class="btn-primary hide-cursor" type="submit">
-                Send message
-              </button>
-            </form>
-            <svg
-              class="circles-form"
-              xmlns="http://www.w3.org/2000/svg"
-              width="530"
-              height="129"
-            >
-              <g fill="none" fill-rule="evenodd" stroke="#FFF" opacity=".25">
-                <ellipse cx="265" cy="40" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="52" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="65" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="77" rx="264.5" ry="39.5" />
-                <ellipse cx="265" cy="89" rx="264.5" ry="39.5" />
-              </g>
-            </svg>
-
-            <div class="message-successfull">
-              <p class="message-successfull__para">
-                Thank you for your message!
-              </p>
-              <p>I am going to reply as soon as possible</p>
-              <svg
-                id="success"
-                width="46"
-                height="46"
-                viewBox="0 0 46 46"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M23 2.875C28.3375 2.875 33.4564 4.99531 37.2305 8.76948C41.0047 12.5436 43.125 17.6625 43.125 23C43.125 28.3375 41.0047 33.4564 37.2305 37.2305C33.4564 41.0047 28.3375 43.125 23 43.125C17.6625 43.125 12.5436 41.0047 8.76948 37.2305C4.99531 33.4564 2.875 28.3375 2.875 23C2.875 17.6625 4.99531 12.5436 8.76948 8.76948C12.5436 4.99531 17.6625 2.875 23 2.875ZM20.493 26.9704L16.0224 22.4969C15.8621 22.3366 15.6718 22.2095 15.4624 22.1227C15.253 22.036 15.0286 21.9914 14.8019 21.9914C14.5753 21.9914 14.3508 22.036 14.1414 22.1227C13.932 22.2095 13.7418 22.3366 13.5815 22.4969C13.2578 22.8206 13.076 23.2596 13.076 23.7173C13.076 24.1751 13.2578 24.6141 13.5815 24.9377L19.274 30.6303C19.4338 30.7913 19.6239 30.9192 19.8334 31.0064C20.0429 31.0937 20.2675 31.1386 20.4944 31.1386C20.7213 31.1386 20.946 31.0937 21.1555 31.0064C21.3649 30.9192 21.5551 30.7913 21.7149 30.6303L33.5024 18.8399C33.6648 18.6803 33.794 18.4901 33.8825 18.2803C33.9711 18.0705 34.0172 17.8453 34.0183 17.6176C34.0193 17.3899 33.9753 17.1642 33.8887 16.9536C33.8021 16.743 33.6747 16.5516 33.5138 16.3905C33.3528 16.2294 33.1616 16.1017 32.9511 16.0149C32.7406 15.9281 32.515 15.8838 32.2873 15.8845C32.0596 15.8853 31.8343 15.9312 31.6244 16.0195C31.4145 16.1078 31.2242 16.2368 31.0644 16.399L20.493 26.9704Z"
-                  fill="#4EE1A0"
-                />
-              </svg>
-            </div>
-          </div>
-        </section>
-        <div class="container">
-          <hr />
-          <nav class="nav-primary">
-            <div class="logo"><p>Mehdi Hilm</p></div>
-            <ul class="socials hide-cursor">
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://github.com/MehdiHilm"
-                  title="Github"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <path
-                      fill="#FFF"
-                      fill-rule="evenodd"
-                      d="M12.304 0C5.506 0 0 5.506 0 12.304c0 5.444 3.522 10.042 8.413 11.672.615.108.845-.261.845-.584 0-.292-.015-1.261-.015-2.291-3.091.569-3.891-.754-4.137-1.446-.138-.354-.738-1.446-1.261-1.738-.43-.23-1.046-.8-.016-.815.97-.015 1.661.892 1.892 1.261 1.107 1.86 2.876 1.338 3.584 1.015.107-.8.43-1.338.784-1.646-2.738-.307-5.598-1.368-5.598-6.074 0-1.338.477-2.446 1.26-3.307-.122-.308-.553-1.569.124-3.26 0 0 1.03-.323 3.383 1.26.985-.276 2.03-.415 3.076-.415 1.046 0 2.092.139 3.076.416 2.353-1.6 3.384-1.261 3.384-1.261.676 1.691.246 2.952.123 3.26.784.861 1.26 1.953 1.26 3.307 0 4.721-2.875 5.767-5.613 6.074.446.385.83 1.123.83 2.277 0 1.645-.015 2.968-.015 3.383 0 .323.231.708.846.584a12.324 12.324 0 0 0 8.382-11.672C24.607 5.506 19.101 0 12.304 0Z"
-                    />
-                  </svg>
-                </a>
-              </li>
-
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://www.youtube.com/@MehdiHilm"
-                  title="YouTube"
-                >
-                  <svg
-                    fill="#ffff"
-                    height="24px"
-                    width="25px"
-                    version="1.1"
-                    id="Layer_1"
-                    xmlns="http://www.w3.org/2000/svg"
-                    xmlns:xlink="http://www.w3.org/1999/xlink"
-                    viewBox="0 0 310 310"
-                    xml:space="preserve"
-                  >
-                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                    <g
-                      id="SVGRepo_tracerCarrier"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    ></g>
-                    <g id="SVGRepo_iconCarrier">
-                      <g id="XMLID_822_">
-                        <path
-                          id="XMLID_823_"
-                          d="M297.917,64.645c-11.19-13.302-31.85-18.728-71.306-18.728H83.386c-40.359,0-61.369,5.776-72.517,19.938 C0,79.663,0,100.008,0,128.166v53.669c0,54.551,12.896,82.248,83.386,82.248h143.226c34.216,0,53.176-4.788,65.442-16.527 C304.633,235.518,310,215.863,310,181.835v-53.669C310,98.471,309.159,78.006,297.917,64.645z M199.021,162.41l-65.038,33.991 c-1.454,0.76-3.044,1.137-4.632,1.137c-1.798,0-3.592-0.484-5.181-1.446c-2.992-1.813-4.819-5.056-4.819-8.554v-67.764 c0-3.492,1.822-6.732,4.808-8.546c2.987-1.814,6.702-1.938,9.801-0.328l65.038,33.772c3.309,1.718,5.387,5.134,5.392,8.861 C204.394,157.263,202.325,160.684,199.021,162.41z"
-                        ></path>
-                      </g>
-                    </g>
-                  </svg>
-                </a>
-              </li>
-
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://ma.linkedin.com/in/mehdi-hilm-1676b9297"
-                  title="LinkedIn"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <path
-                      fill="#FFF"
-                      fill-rule="evenodd"
-                      d="M5.551 3.304c-1.14 0-2.067.926-2.067 2.064 0 1.14.928 2.066 2.067 2.066a2.066 2.066 0 0 0 0-4.13ZM3.767 8.998v11.453h3.562L7.33 8.998H3.767Zm5.798 0V20.45l3.554.002.002-5.668c0-1.454.253-2.941 2.132-2.941 1.851 0 1.851 1.755 1.851 3.036v5.571l3.559-.001v-6.28c0-2.834-.517-5.457-4.27-5.457-1.763 0-2.916.997-3.368 1.85h-.05V8.997h-3.41ZM22.435 24H1.982c-.976 0-1.77-.777-1.77-1.732V1.731C.212.776 1.006 0 1.982 0h20.453c.98 0 1.777.776 1.777 1.73v20.538c0 .955-.797 1.732-1.777 1.732Z"
-                    />
-                  </svg>
-                </a>
-              </li>
-
-              <li class="soclias__item">
-                <a
-                  class="soclias__item--link"
-                  href="https://www.instagram.com/mehdihil/"
-                  title="Instagram"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="25"
-                    height="24"
-                  >
-                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                    <g
-                      id="SVGRepo_tracerCarrier"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    ></g>
-                    <g id="SVGRepo_iconCarrier">
-                      <path
-                        fill-rule="evenodd"
-                        clip-rule="evenodd"
-                        d="M2 6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V18C22 20.2091 20.2091 22 18 22H6C3.79086 22 2 20.2091 2 18V6ZM6 4C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6ZM12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9ZM7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12ZM17.5 8C18.3284 8 19 7.32843 19 6.5C19 5.67157 18.3284 5 17.5 5C16.6716 5 16 5.67157 16 6.5C16 7.32843 16.6716 8 17.5 8Z"
-                        fill="#ffffff"
-                      ></path>
-                    </g>
-                  </svg>
-                </a>
-              </li>
-            </ul>
-          </nav>
+      <!-- ============ STATS ============ -->
+      <section class="section" id="stats">
+        <div class="section__head">
+          <p class="kicker">Full time score</p>
+          <h2>The scoreboard</h2>
         </div>
-      </footer>
-    </div>
 
-    <div class="cursor">
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
+        <div class="scoreboard">
+          <div class="score">
+            <span class="score__num" data-count="530000" data-format="k">530K</span>
+            <span class="score__label">YouTube subscribers</span>
+          </div>
+          <div class="score">
+            <span class="score__num" data-count="60761144" data-format="m">60.8M</span>
+            <span class="score__label">Total views</span>
+          </div>
+          <div class="score">
+            <span class="score__num" data-count="365">365</span>
+            <span class="score__label">Videos uploaded</span>
+          </div>
+          <div class="score">
+            <span class="score__num" data-count="158000" data-format="k">158K</span>
+            <span class="score__label">Instagram followers ✔</span>
+          </div>
+          <div class="score">
+            <span class="score__num" data-count="2015" data-plain>2015</span>
+            <span class="score__label">Grinding since</span>
+          </div>
+        </div>
 
-    <!-- GSAP3 -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+        <div class="hype">
+          <button class="btn btn--hype" id="hypeBtn" type="button">
+            🔥 Smash for hype
+          </button>
+          <p class="hype__meter">
+            Hype level: <b id="hypeCount">0</b>
+            <span id="hypeRank" class="hype__rank">Bronze</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ VIDEOS ============ -->
+      <section class="section" id="videos">
+        <div class="section__head">
+          <p class="kicker">Now showing</p>
+          <h2>Highlight reel</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Video categories">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="bangers">
+            🏆 All-time bangers
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="fresh">
+            🆕 Fresh drops
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="collabs">
+            🤝 Collabs
+          </button>
+        </div>
+
+        <div class="videos" id="videoGrid" aria-live="polite"></div>
+
+        <a
+          class="btn btn--ghost btn--center"
+          href="https://www.youtube.com/@MehdiHilm/videos"
+          target="_blank"
+          rel="noopener"
+          >See all 365 videos →</a
+        >
+      </section>
+
+      <!-- ============ BRANDS ============ -->
+      <section class="section" id="brands">
+        <div class="section__head">
+          <p class="kicker">Sponsored, but make it fun</p>
+          <h2>Brands that pressed start with me</h2>
+        </div>
+
+        <div class="brands">
+          <article class="brand">
+            <a
+              class="brand__img"
+              href="https://youtu.be/iGzdC1QiSJc"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="assets/images/thumbnail-project-1-large.webp"
+                alt="Ligue 1 FUT Draft video thumbnail"
+                loading="lazy"
+              />
+              <span class="play" aria-hidden="true">▶</span>
+            </a>
+            <div class="brand__body">
+              <h3>Ligue 1 Uber Eats</h3>
+              <p>A FUT Draft built only from Ligue 1 players. Mbappé said hi.</p>
+            </div>
+          </article>
+
+          <article class="brand">
+            <a
+              class="brand__img"
+              href="https://youtu.be/rM2BC5iUKQ8"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="assets/images/thumbnail-project-2-large.webp"
+                alt="Forza Motorsport video thumbnail"
+                loading="lazy"
+              />
+              <span class="play" aria-hidden="true">▶</span>
+            </a>
+            <div class="brand__body">
+              <h3>Xbox Game Pass</h3>
+              <p>Finally drove my dream car in Forza Motorsport. 🚗💨</p>
+            </div>
+          </article>
+
+          <article class="brand">
+            <a
+              class="brand__img"
+              href="https://www.youtube.com/live/WhLP__coAeI"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="assets/images/thumbnail-project-3-large.webp"
+                alt="PUBG Mobile Global Chicken Cup thumbnail"
+                loading="lazy"
+              />
+              <span class="play" aria-hidden="true">▶</span>
+            </a>
+            <div class="brand__body">
+              <h3>PUBG Mobile</h3>
+              <p>Live main show for the PUBGM Global Chicken Cup. 🐔</p>
+            </div>
+          </article>
+
+          <article class="brand">
+            <a
+              class="brand__img"
+              href="https://youtu.be/WYcj2Oifmao"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="assets/images/thumbnail-project-4-large.webp"
+                alt="FUT Draft with famous players thumbnail"
+                loading="lazy"
+              />
+              <span class="play" aria-hidden="true">▶</span>
+            </a>
+            <div class="brand__body">
+              <h3>Connect Maroc</h3>
+              <p>The FUT Draft challenge with the most famous players. 🤩</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="offer">
+          <h3>What I can cook up for your brand</h3>
+          <ul class="offer__list">
+            <li><span>🎬</span> Dedicated YouTube videos</li>
+            <li><span>🧩</span> In-video integrations</li>
+            <li><span>📱</span> Instagram Reels &amp; Stories</li>
+            <li><span>🎙️</span> Event shows &amp; live streams</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ ACHIEVEMENTS ============ -->
+      <section class="section" id="achievements">
+        <div class="section__head">
+          <p class="kicker">Side quests</p>
+          <h2>Achievements unlocked</h2>
+        </div>
+        <ul class="badges">
+          <li class="badge"><span class="badge__icon">🎮</span><b>MGE 2025</b><small>Event</small></li>
+          <li class="badge"><span class="badge__icon">⚽</span><b>e-Botola 2024</b><small>Esports</small></li>
+          <li class="badge"><span class="badge__icon">🏆</span><b>FIFAe 25</b><small>Esports</small></li>
+          <li class="badge"><span class="badge__icon">🌍</span><b>World Finals</b><small>Event</small></li>
+          <li class="badge"><span class="badge__icon">🦁</span><b>AEC 24</b><small>Event</small></li>
+          <li class="badge"><span class="badge__icon">📺</span><b>African Show</b><small>On screen</small></li>
+          <li class="badge"><span class="badge__icon">📻</span><b>Hit Radio</b><small>On air</small></li>
+          <li class="badge"><span class="badge__icon">✈️</span><b>Türkiye</b><small>Trip</small></li>
+        </ul>
+        <p class="note">
+          Catch the behind-the-scenes in my
+          <a href="https://www.instagram.com/mehdihil/" target="_blank" rel="noopener"
+            >Instagram highlights</a
+          >.
+        </p>
+      </section>
+
+      <!-- ============ SQUAD ============ -->
+      <section class="section" id="squad">
+        <div class="section__head">
+          <p class="kicker">Starting XI</p>
+          <h2>The squad</h2>
+          <p class="section__sub">
+            Creators I've drafted, battled and lost to (sometimes on purpose).
+            Tap a name to watch the collab.
+          </p>
+        </div>
+        <ul class="squad">
+          <li><a href="https://youtu.be/kShf31Zxemk" target="_blank" rel="noopener">MENCHY_WEEB</a></li>
+          <li><a href="https://youtu.be/Gknn81xlxJM" target="_blank" rel="noopener">Abdo 2xd</a></li>
+          <li><a href="https://youtu.be/pSEzt1rdvIg" target="_blank" rel="noopener">Ahmed Sabiri Gaming</a></li>
+          <li><a href="https://youtu.be/B2V9LU19ED0" target="_blank" rel="noopener">Zakaria_Jylaly</a></li>
+          <li><a href="https://youtu.be/y1RlSv8m2RU" target="_blank" rel="noopener">RedLine</a></li>
+          <li class="squad__you"><a href="#contact">You? 👀</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ============ CONTACT ============ -->
+    <footer class="contact" id="contact">
+      <div class="contact__inner">
+        <div class="contact__copy">
+          <p class="kicker blink">Press start</p>
+          <h2>Let's make something people actually watch.</h2>
+          <p>
+            Brand deals, events, collabs or just a wild video idea: my inbox is
+            open.
+          </p>
+          <div class="email">
+            <a href="mailto:mehdihilm.ads@gmail.com" class="email__link"
+              >mehdihilm.ads@gmail.com</a
+            >
+            <button class="btn btn--small" id="copyEmail" type="button">Copy</button>
+          </div>
+          <ul class="socials">
+            <li>
+              <a href="https://www.youtube.com/@MehdiHilm" target="_blank" rel="noopener" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+                <span>YouTube</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/mehdihil/" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8Zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></svg>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/mehdihilmG" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg>
+                <span>Facebook</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.threads.com/@mehdihil" target="_blank" rel="noopener" aria-label="Threads">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.7 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.7 0-3.1.7-3.9 2l1.6 1c.6-.9 1.5-1.1 2.2-1.1 1 0 1.7.3 2.1.9.3.4.5 1 .6 1.7-.8-.1-1.7-.2-2.6-.1-2.6.1-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.7.4 1.2.9 1.5 1.6.5 1.1.5 2.9-1 4.4-1.3 1.3-2.9 1.9-5.3 1.9-2.6 0-4.6-.9-5.9-2.5-1.2-1.6-1.9-3.8-1.9-6.6s.6-5 1.9-6.6c1.3-1.6 3.3-2.5 5.9-2.5 2.7 0 4.7.9 6 2.5.7.8 1.1 1.8 1.5 2.9l1.9-.5c-.4-1.4-1.1-2.7-1.9-3.7C18.1 1.2 15.6.1 12.4 0 9.2.1 6.7 1.2 5 3.3 3.5 5.2 2.8 7.8 2.7 11v.1c0 3.2.8 5.8 2.3 7.7 1.7 2.1 4.2 3.2 7.4 3.2 2.9 0 4.9-.8 6.6-2.4 2.2-2.2 2.1-4.9 1.4-6.6-.5-1.2-1.5-2.2-2.8-2.9Zm-5 4.7c-1.1.1-2.3-.4-2.4-1.5 0-.8.6-1.7 2.4-1.8h.6c.7 0 1.3.1 1.9.2-.2 2.6-1.4 3-2.5 3.1Z"/></svg>
+                <span>Threads</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <p class="form__title">📨 Send a quick brief</p>
+          <label>
+            <span>Your name</span>
+            <input name="name" type="text" autocomplete="name" required minlength="2" />
+          </label>
+          <label>
+            <span>Brand / channel</span>
+            <input name="brand" type="text" autocomplete="organization" />
+          </label>
+          <label>
+            <span>What's the idea?</span>
+            <textarea name="message" rows="4" required minlength="5"></textarea>
+          </label>
+          <p class="form__error" id="formError" role="alert"></p>
+          <button class="btn btn--primary" type="submit">Send it 🚀</button>
+          <small class="form__small">Opens your email app with everything filled in.</small>
+        </form>
+      </div>
+
+      <div class="footer">
+        <p>© <span id="year">2026</span> Mehdi Hilm · Made with 🔥 and way too many FUT drafts.</p>
+        <p class="footer__secret">Psst: ↑ ↑ ↓ ↓ ← → ← → B A</p>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
